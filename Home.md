@@ -4,7 +4,9 @@
 
 **Projeto:** CAMAAR  
 **Sprint:** Sprint 1  
-**Repositório do fork:** [https://www.figma.com/design/5GVzfaJSBbcXmGvuvAi7WF/Camaar-2024.1?node-id=0-1&p=f]
+**Repositório do fork:** [https://www.figma.com/design/5GVzfaJSBbcXmGvuvAi7WF/Camaar-2024.1?node-id=0-1&p=f]  
+**Kanban do projeto: ** [https://github.com/users/yuri-sl/projects/7]  
+**Wiki do projeto:** [https://github.com/yuri-sl/CAMAAR/wiki]  
 
 ### Integrantes
 
