@@ -1,4 +1,4 @@
-# Sprint 2 — Documentação de Funcionalidades
+# Documentação de Funcionalidades
 
 ## Visão Geral
 
