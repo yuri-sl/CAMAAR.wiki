@@ -188,7 +188,7 @@ Permite que o administrador importe dados exportados do SIGAA para popular a bas
    | `Estudante` | `usuario_id` |
    | `Matricula` | `estudante + turma` |
 
-6. Usuários importados recebem senha temporária no formato `Camaar{matricula}`.
+6. Quando os dados são importados, emails são disparados para cada um dos usuários contendo um link de acesso com token que expira em 48h. Ao acessar o link contido no email, o usuário deverá definir a sua senha para que ele seja efetivamente cadastrado no sistema.
 7. O código da turma (ex.: `"TA"`) é convertido para número ordinal (`A=1`, `B=2`, ...).
 8. Ao final, uma mensagem de resumo indica a quantidade de registros criados.
 
@@ -245,16 +245,13 @@ Permite que o administrador visualize um relatório consolidado com informaçõe
 
 #### Descrição
 
-Permite que usuários importados do SIGAA — que recebem uma senha temporária gerada automaticamente no processo de importação — definam uma senha permanente de sua escolha no primeiro acesso ao sistema.
+Permite que usuários importados do SIGAA, ao acessarem o link enviado pelo email com token que expira em 48h, consigam definir uma senha permanente de sua escolha no primeiro acesso ao sistema.
 
 #### Funcionamento
 
-1. Usuários importados via SIGAA (F06) recebem uma senha temporária no formato `Camaar{matricula}` (ex.: `Camaar190084006`).
-2. No primeiro acesso, o usuário realiza login com a senha temporária.
-3. O sistema disponibiliza o fluxo de redefinição de senha em `GET /senha/redefinir`.
-4. O usuário informa a senha temporária como senha atual e define uma nova senha pessoal, obedecendo às regras de complexidade (mínimo 8 caracteres, letras e números).
-5. A nova senha substitui a temporária, completando o processo de definição de credenciais permanentes.
-
+1. Usuários importados via SIGAA (F06) recebem um email (presente na pasta "/notificacoes") contendo um link para que cadastre a senha de suas conta.
+2. O usuário que recebeu o email deve abrir o link que expira em 48h e cadastrar uma senha para a sua conta.
+3. Após realizar o cadastro de uma senha para a sua conta e confirmar, o usuário consegue entrar no sistema.
 ---
 
 ### F10 — Criação de formulário para discentes e docentes
