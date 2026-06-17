@@ -8,6 +8,10 @@ O sistema CAMAAR é uma aplicação web desenvolvida em **Ruby on Rails 8.1.3** 
 
 ---
 
+## Usuário para acesso ao sistema:
+
+Email: admin@unb.br · Senha: Admin123
+
 ## Tabela de Features
 
 | ID  | Funcionalidade | Issue | Responsável | Pontos |
