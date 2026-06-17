@@ -12,7 +12,7 @@ O sistema CAMAAR é uma aplicação web desenvolvida em **Ruby on Rails 8.1.3** 
 
 Email: admin@unb.br · Senha: Admin123
 
-## Tabela de Features
+## Tabela de Features implementadas
 
 | ID  | Funcionalidade | Issue | Responsável | Pontos |
 |-----|----------------|-------|-------------|-------:|
@@ -29,7 +29,6 @@ Email: admin@unb.br · Senha: Admin123
 | F11 | Atualizar base de dados com os dados do SIGAA | [#108](https://github.com/EngSwCIC/CAMAAR/issues/108) | Yuri Santana Lopes | 8 |
 | F12 | Sistema de gerenciamento por departamento | [#106](https://github.com/EngSwCIC/CAMAAR/issues/106) | Arthur Souza Chagas | 8 |
 | F13 | Visualização de formulários para responder | [#109](https://github.com/EngSwCIC/CAMAAR/issues/109) | João Felipe Stein | 3 |
-| F14 | Visualização de resultados de formulários | [#110](https://github.com/EngSwCIC/CAMAAR/issues/110) | Luidgi Varela Carneiro | 5 |
 | F15 | Visualização de templates criados | [#111](https://github.com/EngSwCIC/CAMAAR/issues/111) | João Vitor das Neves Romero | 2 |
 | F16 | Edição / deleção de templates | [#112](https://github.com/EngSwCIC/CAMAAR/issues/112) | João Felipe Stein | 3 |
 
