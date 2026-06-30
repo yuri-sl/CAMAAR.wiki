@@ -12,11 +12,11 @@ As atividades foram organizadas em cinco frentes:
 
 | Frente | Responsabilidade | Situacao |
 |---|---|---|
-| Pessoa 1 | Infraestrutura das ferramentas e metricas iniciais | Concluido |
-| Pessoa 2 | Refatoracao dos controllers | Pendente de consolidacao |
-| Pessoa 3 | Refatoracao dos models e regras de negocio | Pendente de consolidacao |
-| Pessoa 4 | Testes, cobertura e happy/sad path | Pendente de consolidacao |
-| Pessoa 5 | Wiki, documentacao final e revisao do PR | Em andamento |
+| Yuri | Infraestrutura das ferramentas e metricas iniciais | Concluido |
+| João Victor Romero | Refatoracao dos controllers | Pendente de consolidacao |
+| João Felipe Stein | Refatoracao dos models e regras de negocio | Pendente de consolidacao |
+| Artur | Testes, cobertura e happy/sad path | Pendente de consolidacao |
+| Luidgi | Wiki, documentacao final e revisao do PR | Em andamento |
 
 ## Ferramentas usadas
 
@@ -217,9 +217,9 @@ Os metodos criados ou refatorados devem conter comentarios RDoc indicando:
 
 ## Pendencias para fechar esta Wiki
 
-1. Receber da Pessoa 2 a lista final de controllers refatorados.
-2. Receber da Pessoa 3 a lista final de models/services refatorados.
-3. Receber da Pessoa 4 os resultados finais de RSpec, Cucumber e SimpleCov.
+1. Receber da João Victor Romero a lista final de controllers refatorados.
+2. Receber da João Felipe Stein a lista final de models/services refatorados.
+3. Receber da Artur os resultados finais de RSpec, Cucumber e SimpleCov.
 4. Rodar ou receber o resultado final de RubyCritic, RuboCop Metrics e RDoc.
 5. Substituir todos os campos `Pendente` pelos valores finais.
 6. Revisar o PR final antes da entrega.
